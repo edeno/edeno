@@ -10,7 +10,7 @@ May 2027
 
   Spring Hippocampal Symposium, Verona, Italy
 
-Nov 2026
+Dec 2026
 : Neuroscience Frontiers
 
   Columbia University, New York, NY
