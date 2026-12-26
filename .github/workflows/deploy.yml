@@ -34,7 +34,7 @@ jobs:
         fetch-depth: 0
 
     # Python version comes from .python-version; dependencies from uv.lock.
-    - uses: astral-sh/setup-uv@v10.3.3
+    - uses: astral-sh/setup-uv@v10.4.2
 
     - name: Install dependencies
       run: uv sync --locked --group test
@@ -51,7 +51,7 @@ jobs:
         uv run make dirhtml
 
     - if: ${{ github.ref == 'refs/heads/main' }}
-      uses: actions/upload-pages-artifact@v5.0.0
+      uses: actions/upload-pages-artifact@v5.0.1
       with:
         path: ./_build/dirhtml
 
